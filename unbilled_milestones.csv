@@ -1,0 +1,13 @@
+milestone_id,customer_id,contract_id,description,completion_date,amount,currency,status
+MIL-7701,CUST-1043,CON-500,Phase 1 delivery,2026-04-15,65000,GBP,completed_not_invoiced
+MIL-7702,CUST-1043,CON-500,Phase 2 delivery,2026-05-01,48000,GBP,completed_not_invoiced
+MIL-7703,CUST-1108,CON-502,Quarterly review,2026-04-30,32000,GBP,completed_not_invoiced
+MIL-7704,CUST-1212,CON-504,Onboarding sprint,2026-05-05,28000,GBP,completed_not_invoiced
+MIL-7705,CUST-1317,CON-506,Migration phase,2026-04-22,41000,GBP,completed_not_invoiced
+MIL-7706,CUST-2315,CON-512,DE rollout milestone,2026-05-10,27000,GBP,completed_not_invoiced
+MIL-7707,CUST-2402,CON-514,SE training delivery,2026-04-28,18000,GBP,completed_not_invoiced
+MIL-7708,CUST-1604,CON-516,Custom build,2026-05-02,22000,GBP,completed_not_invoiced
+MIL-7709,CUST-1820,CON-518,Campaign delivery,2026-05-09,15000,GBP,completed_not_invoiced
+MIL-7710,CUST-1043,CON-501,Support quarter,2026-05-15,24000,GBP,completed_not_invoiced
+MIL-7711,CUST-1108,CON-502,Statement-of-work close,2026-03-30,36000,GBP,invoiced
+MIL-7712,CUST-1212,CON-505,Analytics POC,2026-03-15,30000,GBP,invoiced

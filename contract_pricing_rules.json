@@ -1,0 +1,47 @@
+{
+  "version": "2026.05",
+  "rules": [
+    {
+      "contract_id": "CON-500",
+      "customer_id": "CUST-1043",
+      "base_rate_card": "RC-22",
+      "current_rate_card_due": "RC-23",
+      "uplift": {
+        "index": "CPI_UK",
+        "rate_pct": 3.4,
+        "last_due_date": "2026-04-01",
+        "applied": false
+      },
+      "annual_value_gbp": 2400000,
+      "notes": "CPI uplift not applied in latest billing cycle."
+    },
+    {
+      "contract_id": "CON-501",
+      "customer_id": "CUST-1043",
+      "base_rate_card": "RC-22",
+      "current_rate_card_due": "RC-23",
+      "uplift": {
+        "index": "CPI_UK",
+        "rate_pct": 3.4,
+        "last_due_date": "2026-04-01",
+        "applied": false
+      },
+      "annual_value_gbp": 2400000,
+      "notes": "CPI uplift not applied in latest billing cycle."
+    },
+    {
+      "contract_id": "CON-520",
+      "customer_id": "CUST-1551",
+      "base_rate_card": "RC-22",
+      "current_rate_card_due": "RC-23",
+      "uplift": {
+        "index": "CPI_UK",
+        "rate_pct": 3.4,
+        "last_due_date": "2026-04-01",
+        "applied": true
+      },
+      "annual_value_gbp": 600000,
+      "notes": "Control \u2014 CPI applied correctly."
+    }
+  ]
+}

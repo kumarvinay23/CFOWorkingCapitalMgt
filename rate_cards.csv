@@ -1,0 +1,10 @@
+rate_card_id,role_or_sku,rate,currency,effective_from,effective_to
+RC-22,Consultant Day Rate,1250,GBP,2025-04-01,2026-03-31
+RC-22,Senior Consultant Day Rate,1750,GBP,2025-04-01,2026-03-31
+RC-22,Principal Day Rate,2400,GBP,2025-04-01,2026-03-31
+RC-23,Consultant Day Rate,1325,GBP,2026-04-01,2027-03-31
+RC-23,Senior Consultant Day Rate,1850,GBP,2026-04-01,2027-03-31
+RC-23,Principal Day Rate,2550,GBP,2026-04-01,2027-03-31
+RC-30,License - Tier 1,14000,GBP,2025-01-01,2026-12-31
+RC-30,License - Tier 2,22000,GBP,2025-01-01,2026-12-31
+RC-30,License - Tier 3,38000,GBP,2025-01-01,2026-12-31

@@ -1,0 +1,7 @@
+tax_type,due_date,amount,currency,notes
+VAT Q3,2026-08-07,1850000,GBP,Quarterly VAT return
+VAT Q4,2026-11-07,1920000,GBP,Quarterly VAT return
+VAT Q1,2026-12-15,2100000,GBP,Quarterly VAT — driver of December cash dip
+Corp Tax,2026-10-01,3400000,GBP,Annual corporation tax
+PAYE Jun,2026-06-22,780000,GBP,Monthly PAYE/NIC
+PAYE Jul,2026-07-22,790000,GBP,Monthly PAYE/NIC

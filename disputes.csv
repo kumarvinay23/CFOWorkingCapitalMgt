@@ -1,0 +1,5 @@
+dispute_id,invoice_id,opened_at,reason,status,notes
+DSP-991,INV-44003,2026-04-10,billing_dispute,open,Price not matched to PO
+DSP-992,INV-44004,2026-04-22,service_quality,open,SLA breach claim
+DSP-993,INV-44006,2026-05-02,billing_dispute,open,VAT applied incorrectly
+DSP-994,INV-44011,2026-03-30,service_quality,resolved,Resolved 2026-05-15

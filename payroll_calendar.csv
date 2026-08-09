@@ -1,0 +1,14 @@
+run_type,pay_date,amount,currency,notes
+monthly,2026-05-25,2350000,GBP,regular monthly run
+monthly,2026-06-24,2350000,GBP,regular monthly run
+monthly,2026-07-24,2350000,GBP,regular monthly run
+monthly,2026-08-23,2350000,GBP,regular monthly run
+monthly,2026-09-22,2350000,GBP,regular monthly run
+monthly,2026-10-22,2350000,GBP,regular monthly run
+monthly,2026-11-21,2350000,GBP,regular monthly run
+monthly,2026-12-21,2350000,GBP,regular monthly run
+monthly,2027-01-20,2350000,GBP,regular monthly run
+monthly,2027-02-19,2350000,GBP,regular monthly run
+monthly,2027-03-21,2350000,GBP,regular monthly run
+monthly,2027-04-20,2350000,GBP,regular monthly run
+annual_bonus,2026-12-10,1900000,GBP,annual bonus run

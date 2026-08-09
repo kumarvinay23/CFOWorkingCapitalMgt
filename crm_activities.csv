@@ -1,0 +1,10 @@
+activity_id,customer_id,activity_date,channel,summary,owner
+ACT-9001,CUST-1043,2026-05-20,email,Reminder sent re: INV-44000,S. Patel
+ACT-9002,CUST-1043,2026-05-22,call,Promise to pay 2026-06-05,S. Patel
+ACT-9003,CUST-1108,2026-05-15,email,Reminder re: INV-44003,S. Patel
+ACT-9004,CUST-1108,2026-05-18,call,Disputed item flagged,S. Patel
+ACT-9005,CUST-1212,2026-05-10,email,Statement sent,L. Brown
+ACT-9006,CUST-1317,2026-05-12,meeting,Dispute resolution scheduled,Account Director
+ACT-9007,CUST-1422,2026-05-19,email,Reminder,S. Patel
+ACT-9008,CUST-1551,2026-05-21,email,Credit-limit review request,L. Brown
+ACT-9009,CUST-2104,2026-05-08,call,Framework PMO follow-up,S. Patel

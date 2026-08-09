@@ -1,0 +1,26 @@
+# Production runtime dependencies for the CFO Working Capital Agent webservice.
+# Install: pip install -r requirements.txt
+# Run:    uvicorn cfo_agent.api.app:app --host 0.0.0.0 --port ${PORT:-8000}
+
+# Config
+python-dotenv>=1.0.1
+
+# API
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+pydantic>=2.7.0
+
+# Persistence (PostgreSQL)
+SQLAlchemy>=2.0.0
+psycopg[binary]>=3.2.0
+
+# Data / utilities used by the pipeline and agents
+pandas>=2.2.0
+python-dateutil>=2.9.0
+croniter>=2.0.0
+requests>=2.32.0
+jsonschema>=4.23.0
+
+# Optional LLM / memory extras (OpenAI, Anthropic, Tavily, Mongo, etc.):
+#   pip install -r requirements-optional.txt

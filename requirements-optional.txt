@@ -1,0 +1,14 @@
+# Optional integrations — not required to serve the FastAPI webservice.
+# Install when enabling LLM polish/extraction, web search, or Mongo memory:
+#   pip install -r requirements-optional.txt
+
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+langchain-anthropic>=0.2.0
+
+tavily-python>=0.5.0
+huggingface-hub>=0.25.0
+pymongo>=4.8.0

@@ -1,0 +1,3 @@
+override_id,entity_id,field,new_value,author,applied_at,notes
+OVERRIDE-001,CUST-1317,invoice_status,cleared,Finance Ops,2026-05-10,Manual override after dispute resolution
+OVERRIDE-002,SUP-201,payment_terms_days,60,AP Lead,2026-04-22,Negotiated new terms — system not yet updated

@@ -1,0 +1,11 @@
+customer_id,observed_at,score_band,score,trend,notes
+CUST-1043,2026-05-24,A,72,stable,
+CUST-1108,2026-05-24,A-,68,stable,
+CUST-1212,2026-05-24,B+,61,watch,Recent late-payment trend
+CUST-1317,2026-05-24,A,70,stable,
+CUST-1422,2026-05-24,B+,60,stable,
+CUST-1551,2026-05-24,B,55,deteriorating,Credit limit reduction recommended
+CUST-1712,2026-05-24,C+,48,deteriorating,High late-payment risk
+CUST-1908,2026-05-24,B-,52,watch,
+CUST-2010,2026-05-24,AA,92,stable,Public sector — slow but reliable
+CUST-2104,2026-05-24,AA,91,stable,Public sector framework
